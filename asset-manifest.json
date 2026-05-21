@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/saudi-app/static/css/main.b18f934d.css",
+    "main.js": "/saudi-app/static/js/main.18775ae2.js",
+    "index.html": "/saudi-app/index.html",
+    "main.b18f934d.css.map": "/saudi-app/static/css/main.b18f934d.css.map",
+    "main.18775ae2.js.map": "/saudi-app/static/js/main.18775ae2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b18f934d.css",
+    "static/js/main.18775ae2.js"
+  ]
+}
